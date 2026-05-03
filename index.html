@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spice Haven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Spice Haven</h1>
+        <p>Delicious Food, Delivered Fresh</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section class="menu">
+        <h2>Our Menu</h2>
+        <div class="item">Pizza - ₹299</div>
+        <div class="item">Burger - ₹149</div>
+        <div class="item">Pasta - ₹199</div>
+    </section>
+
+    <div id="chatbot">
+        <div id="chat-header">Chat with FoodyBot 🤖</div>
+        <div id="chat-box"></div>
+        <input type="text" id="user-input" placeholder="Ask something..." />
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>
